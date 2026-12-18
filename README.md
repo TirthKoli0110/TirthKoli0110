@@ -85,7 +85,7 @@ https://github.com/TirthKoli0110/Web-Technology-Notes
 
 ---
 
-## 🤖 James AI (Future Project)
+## 🤖 Javier AI (Future Project)
 
 A personal AI assistant project focused on:
 
