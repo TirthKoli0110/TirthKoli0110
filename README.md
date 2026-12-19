@@ -152,15 +152,15 @@ A collection of organized web development notes for students.
 
 🌐 Portfolio
 
-https://your-portfolio-link.com
+file:///C:/Users/Tirth%20Koli/OneDrive/Documents/TirthWT/Portfolio/TK.html
 
 💼 LinkedIn
 
-https://linkedin.com/in/your-linkedin
+www.linkedin.com/in/tirth-koli-910b2b447
 
 📧 Email
 
-your-email@example.com
+tirthkoli210@gmail.com
 
 ---
 
