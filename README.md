@@ -1,159 +1,171 @@
-# Hi there 👋, I'm Tirth Koli
+<h1 align="center">Hi 👋, I'm Tirth Koli</h1>
 
-### 💻 Computer Engineering Student | Software Development • Linux • Problem Solving
-
-I'm a Computer Engineering student passionate about software development, Linux, web technologies, and system fundamentals. I enjoy building projects that improve my programming skills while exploring how computers, operating systems, networks, and AI systems work.
-
----
+<h3 align="center">
+Computer Engineering Student • Software Developer • Game Developer
+</h3>
 
 <p align="center">
-  <img src="./assets/tirth-about-me.png" width="750" alt="Tirth Koli - About Me">
-</p>
-
-<p align="center">
-  <i>
-  A visual representation of my journey — coding, fitness, football, discipline, creativity, and continuous improvement.
-  </i>
+Building projects, solving problems, and learning one step at a time.
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 🎓 Computer Engineering Student
-- 💻 Interested in Software Development and System Technologies
-- 🐧 Exploring Linux, Networking, and Operating Systems
-- 🌐 Building Web Development Projects
-- ⚽ Football enthusiast and creator of custom football projects
-- 💪 Focused on fitness, discipline, and self-improvement
-- 🤖 Working towards building my personal AI assistant **James AI**
+🎓 First-Year Computer Engineering Student
 
----
+💻 Passionate about Software Development and Computer Systems
 
-# 🚀 Currently Learning
+🎮 Currently building **KingSlayer**, a 2.5D Action RPG using Godot
 
-- 🐧 Linux Command Line & Networking
-- 💻 C++ Programming
-- 🐍 Python Programming
-- 🌐 Web Development
-- 🧩 Data Structures & Problem Solving
-- 🤖 Artificial Intelligence & Automation
+🐧 Exploring Linux, Networking, and Operating Systems
+
+🌐 Building Web Development Projects
+
+🚀 Always learning new technologies and improving every day
 
 ---
 
-# 💻 Tech Stack
+# 🚀 Featured Projects
 
-## 👨‍💻 Languages & Web Technologies
+## 🎮 KingSlayer *(In Development)*
+
+A 2.5D Action RPG inspired by Black Myth: Wukong and Shadow Fight.
+
+### Planned Features
+
+- Fast-paced Combat
+- Boss Battles
+- Story Mode
+- Character Progression
+- Beautiful Environments
+
+**Tech**
+
+- Godot Engine
+- GDScript
+
+---
+
+## 🌐 Personal Portfolio
+
+My personal portfolio website showcasing my projects and journey.
+
+### Built With
+
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## 📚 Web Technology Notes
+
+A collection of organized web development notes for students.
+
+---
+
+# 🛠️ Tech Stack
+
+## Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js" />
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,gdscript" />
 </p>
 
-## 🛠️ Tools & Platforms
+## Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,godot" />
 </p>
 
 ---
 
-# 📂 Featured Projects
+# 📚 Currently Learning
 
-## 🌐 Personal Portfolio Website
-
-A responsive portfolio website built to showcase my skills, projects, and learning journey.
-
-**Tech Stack:**
-
-`HTML • CSS • JavaScript`
-
-🔗 Repository:
-https://github.com/TirthKoli0110/My-Portfolio
+- Linux Command Line
+- Computer Networks
+- C++
+- Python
+- Godot Game Development
+- Git & GitHub
+- Web Development
 
 ---
 
-## 📖 Web Technology Notes
+# 🎯 Goals for 2027
 
-An interactive study website featuring organized Web Technology notes with a clean interface, responsive design, and modern user experience.
-
-**Tech Stack:**
-
-`HTML • CSS • JavaScript`
-
-🔗 Repository:
-https://github.com/TirthKoli0110/Web-Technology-Notes
+- ✅ Build KingSlayer into a complete game
+- ✅ Master C++
+- ✅ Improve Python Development
+- ✅ Learn Linux & Networking
+- ✅ Contribute to Open Source
+- ✅ Become a Software Engineer
 
 ---
 
-## 🤖 Javier AI (Future Project)
-
-A personal AI assistant project focused on:
-
-- 🎙️ Voice interaction
-- ⚙️ Automation
-- 🧠 Memory systems
-- 📌 Personal productivity
-- 🤖 Smart assistance
-
----
-
-# 🔥 Current Focus
-
-- Strengthening programming fundamentals
-- Mastering Data Structures & Algorithms
-- Learning Linux and Computer Networking
-- Building real-world software projects
-- Exploring AI development
-- Improving problem-solving skills
-
----
-
-# 🎯 Goals
-
-- 🚀 Become a strong software developer
-- 🧩 Master DSA
-- 🌎 Build useful applications
-- 🌱 Contribute to Open Source
-- 🤖 Create AI-based projects
-- 📈 Continuously improve myself
-
----
-
-# 📈 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TirthKoli0110&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TirthKoli0110&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthKoli0110&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirthKoli0110&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=TirthKoli0110&theme=tokyonight"/>
 
 </p>
 
 ---
 
-# 🏆 Personal Philosophy
+# 📈 GitHub Activity
 
-> **"Learn. Build. Improve. Repeat."**
+<p align="center">
 
-> **"Discipline builds freedom."**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TirthKoli0110&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🌟 Current Focus
+
+✔ Software Development
+
+✔ Linux
+
+✔ Computer Networks
+
+✔ Web Development
+
+✔ Game Development
+
+✔ Problem Solving
 
 ---
 
 # 📫 Connect With Me
 
-📧 Email:
-tirthkoli210@gmail.com
+🌐 Portfolio
 
-💼 LinkedIn:
-YOUR-LINKEDIN-URL
+https://your-portfolio-link.com
 
-🐙 GitHub:
-https://github.com/TirthKoli0110
+💼 LinkedIn
+
+https://linkedin.com/in/your-linkedin
+
+📧 Email
+
+your-email@example.com
 
 ---
 
 <p align="center">
 
-⭐ Thank you for visiting my profile!
+"Great software is built one commit at a time."
 
 </p>
